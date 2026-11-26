@@ -2,7 +2,7 @@
 
 > **Disclaimer.** Written by AI, semi-supervised, from public data. It will contain errors. Every fact cites a public source — check it there. Report corrections as a GitHub issue; they will be pursued with vigour.
 
-*Generated 2026-10-02. Informational only: all figures are counts of recorded evidence. The scoring method is in Appendix A.*
+*Generated 2026-11-26. Informational only: all figures are counts of recorded evidence. The scoring method is in Appendix A.*
 
 ## 1. Coverage
 
@@ -65,16 +65,16 @@ Levels run from 1 (no technical exposure) to 6 (current hands-on engineering wit
 
 | Company | Director | Independent | Level | Grade | Degrees (as recorded) | Career evidence (as recorded) |
 |---|---|---|---|---|---|---|
-| Megaport | Jay Adelson | Y | 5 | V | B.S. Communications (Boston University) — non-technical | Netcom On-Line 1994–97: "managed both access and network operations"; PAIX operations manager 1997–98 and co-responsible for "designing, building and operating" PAIX;… |
-| Megaport | Mohit Lad | Y | 5 | V | Ph.D. Computer Science (UCLA) (S1) | Co-founder and former CEO of ThousandEyes (acquired by Cisco 2020); Cisco SVP Network Assurance; NANOG Program Committee; "widely recognised for his deep technical… |
+| Megaport | Jay Adelson | Y | 5 | V | B.S. Communications (Boston University) — non-technical | Netcom On-Line 1994–97: managed access and network operations; PAIX operations manager 1997–98 and co-responsible for designing, building and operating PAIX; Equinix… |
+| Megaport | Mohit Lad | Y | 5 | V | Ph.D. Computer Science (UCLA) (S1) | Co-founder and former CEO of ThousandEyes (acquired by Cisco 2020); Cisco SVP Network Assurance; NANOG Program Committee; S1 describes Lad's technical expertise as… |
 | NextDC | Jamaludin Ibrahim | Y | 5 | V | BSc Business Administration, minor in Mathematics (Cal State Chico, 1978); MBA (Operations Research &… | IBM Malaysia 1981–93: first five years as Systems Engineer (Dialog Axiata disclosure, Tier 2; NXT AR confirms "systems engineering", Tier 1); MD DEC Malaysia 1993–97;… |
 | Superloop | Tony Clark | Y | 5 | V | none stated in public sources | Co-founder Rising Sun Pictures (1995), Cinenet Systems and Cospective (S1); VFX Supervisor credits incl. *Sky Captain and the World of Tomorrow* (2004), *Harry Potter… |
 | Pentanet | David Buckingham | Y | 4 | V | Bachelor of Technology (Hons) in Engineering Science, Loughborough University of Technology (MAQ FY26 Annual… | TMT corporate leader 30+ yrs (MAQ ASX 19 Sep 2025); NED Macquarie Technology |
-| Aussie Broadband | Jean-Baptiste Rousselot | Y | 4 | V | not stated in public sources checked (ABB ASX 3 Sep 2026; Notice of AGM 21 Sep 2026) | Telstra, NBN Co C-suite ("led large scale network rollouts and operational transformation"), Chorus CEO; NED BAI Communications; TCF NZ NED/Chair |
+| Aussie Broadband | Jean-Baptiste Rousselot | Y | 4 | V | not stated in public sources checked (ABB ASX 3 Sep 2026; Notice of AGM 21 Sep 2026) | Telstra, NBN Co C-suite (led large network roll-outs and operational transformation), Chorus CEO; NED BAI Communications; TCF NZ NED/Chair |
 | Aussie Broadband | Michael Omeros | N | 4 | V | BEng Electronics (1st Hons), BIT (with Distinction) | Senior management GBST, Zurich (UK); co-founded telco/cloud/IT businesses 2007–11; MD Over the Wire; Group Exec Wholesale & CEO Symbio |
 | Comms Group | Peter McGrath | N | 4 | V | B.Eng, MBA | 30+ yrs telecommunications/ICT; CEO of several Australian telcos; equity capital markets |
 | Infratil | Andrew Clark | Y | 4 | V | BEng, BSc, MBA | BCG (CEO ANZ, CEO Indonesia); Chief Transformation Officer NAB |
-| Macquarie Technology Group | Aidan Tudehope | N | 4 | V | BCom | MD Hosting Group (Cloud Services & Government, Data Centres), leads Secure Government Cloud and Cyber Security; former COO; "instrumental in the development of… |
+| Macquarie Technology Group | Aidan Tudehope | N | 4 | V | BCom | MD Hosting Group (Cloud Services & Government, Data Centres), leads Secure Government Cloud and Cyber Security; former COO; had a central role in developing Macquarie… |
 | Macquarie Technology Group | David Buckingham | Y | 4 | V | Bachelor of Technology (Hons) in Engineering Science, Loughborough University of Technology (S3); ICAEW… | More than 30 years as a corporate leader in telecommunications, media and technology (S2, S3); Chair/NED of Pentanet (ASX:5GG), Hiremi, Way2VAT, Hyprfire (S3) |
 | Megaport | Michael Klayko | Y | 4 | V | B.S. electronic engineering technology (Ohio Institute of Technology) (Brocade DEF 14A, Tier 1) | CEO Brocade 2005–13; CEO Rhapsody Networks; EVP McDATA; SVP N. America Sales EMC; HP, IBM executive roles; Operating Executive, Marlin Equity |
 | Megaport | Michael Reid | N | 4 | V | Degree in Aerospace Engineering (QUT) | Cisco: ThousandEyes CRO, Worldwide Head of Sales for acquisitions, regional sales; 20+ yrs industry |
@@ -82,11 +82,11 @@ Levels run from 1 (no technical exposure) to 6 (current hands-on engineering wit
 | NextDC | Dr Eileen Doyle | Y | 4 | V | PhD Applied Statistics (Newcastle); Fulbright Scholar (Business Management, Columbia); FTSE; FAICD | Chair PWCS (coal loader) 1998–2009; Deputy Chair CSIRO to 2016; boards AirServices Australia, Newcastle Port, Austrade; NED Oil Search, GPT, Boral, Santos |
 | NextDC | Stephen Smith | Y | 4 | V | BS Engineering (U.S. Military Academy, West Point) | CEO & President Equinix 2007–18; CEO Zayo Group (current); HP SVP Worldwide Services 2005–06; Lucent VP 2004–05; EDS 1987–2004 (Chief Sales Officer, President APAC); US… |
 | Optus (Singtel Optus Pty Limited) | Yuen Kuan Moon | N | 4 | V |  |  |
-| Superloop | Drew Kelton | Y | 4 | V | BSc Electrical and Electronic Engineering (commendation), University of Western Scotland; "Chartered… | 40+ yrs ICT/telco, "senior operational roles" UK, Europe, India, Australasia, US; other current listed directorship: Locate Technologies (from 30 Jul 2021) |
+| Superloop | Drew Kelton | Y | 4 | V | BSc Electrical and Electronic Engineering (commendation), University of Western Scotland; bio describes… | 40+ yrs ICT/telco, "senior operational roles" UK, Europe, India, Australasia, US; other current listed directorship: Locate Technologies (from 30 Jul 2021); has joined… |
 | Superloop | Paul Tyler | N | 4 | V | Bachelor of Electrical Engineering (UNSW); Executive MBA (UCD); FAICD | Nokia executive roles incl. President of Nokia Asia Pacific (Singapore); Telstra GMD International and Business 2016–18; NBN Co Chief Customer Officer Business 2018–20 |
-| Swoop Holdings | William (Paul) Reid | N | 4 | V | MSc (IT) (Stirling), BA (Hons) (Kingston) | Joined Swoop 2008; "managed network deployment for Swoop across Australia"; 15 yrs management consultant (A.T. Kearney, Andersen) |
-| Telstra | Eelco Blok | Y | 4 | V | MS, BBA | KPN ~35 yrs, CEO 2011–18; started in Finance; "responsible for several businesses including Carrier Services, Corporate Networks and Network Operations"; KPN Board of… |
-| TPG Telecom | Iñaki Berroeta | N | 4 | V | MSc Telecommunications (Bilbao Superior School of Telecommunications Engineering), MBA (Henley) | 30 yrs telco; CEO VHA 2014–20, Vodafone Romania, Malta; "various operational roles at Vodafone Spain, Global Star USA, AirTouch International, Airtile Moviles" |
+| Swoop Holdings | William (Paul) Reid | — | 4 | V | MSc (IT) (Stirling), BA (Hons) (Kingston) | Joined Swoop 2008; managed the roll-out of Swoop's network across Australia (S1); 15 yrs management consultant (A.T. Kearney, Andersen) |
+| Telstra | Eelco Blok | Y | 4 | V | MS, BBA | KPN ~35 yrs, CEO 2011–18; started in Finance; responsible for several KPN businesses including Carrier Services, Corporate Networks and Network Operations; KPN Board of… |
+| TPG Telecom | Iñaki Berroeta | N | 4 | V | MSc Telecommunications (Bilbao Superior School of Telecommunications Engineering), MBA (Henley) | 30 yrs telco; CEO VHA 2014–20, Vodafone Romania, Malta; operational roles at Vodafone Spain, Global Star USA, AirTouch International and Airtile Moviles (name as given… |
 | TPG Telecom | John Otty | N | 4 | V | Electronic Engineering (Cambridge), FCA | Vodafone Group Financial Controller; Group Technology Financial Director; CFO AMAP |
 | Tuas | Craig Levy | Y | 4 | V | BCom; Lucent internetworking certifications | TPG Telecom COO who oversaw TPG's network division; Operations Director Vox Telecom |
 | Vocus Group | Norman Chan | — | 4 | V |  |  |
@@ -122,14 +122,13 @@ Directors outside the mapped range or previously unclassified: **18**.
 
 | Company | File | Format and technology entry (as recorded) |
 |---|---|---|
-| Pentanet | `data/skill_matrices/5GG_FY26.md` | list of 12 "key skills ... considered necessary and available across the current Board composition". No counts, ratings or per-director attribution. — technology/network-engineering skill listed in matrix: none. Directors scored L4+: 1 (Buckingham, L4, engineering degree per MAQ FY26 Annual Report); L5+: 0; L2: 3 (telco/tech-sector careers); L1: 1. |
+| Pentanet | `data/skill_matrices/5GG_FY26.md` | list of 12 key skills that the Board considers necessary and available among its current members. No counts, ratings or per-director attribution. — technology/network-engineering skill listed in matrix: none. Directors scored L4+: 1 (Buckingham, L4, engineering degree per MAQ FY26 Annual Report); L5+: 0; L2: 3 (telco/tech-sector careers); L1: 1. |
 | Aussie Broadband | `data/skill_matrices/ABB_FY26.md` | Limited / Capable / Advanced / Expert. Aggregate counts printed on bars (grade V). — 2 "Expert" in Technology and Digital; frame gives 2 at L4 (Omeros V, Adam-Gedge P), 0 at L5+. Plausible match if "Expert" = Omeros and Adam-Gedge. |
 | DigiCo Infrastructure REIT | `data/skill_matrices/DGT_FY26.md` | 12 skills, each marked "Yes" for the board as a whole. No counts, ratings or per-director attribution. — all five directors L1, including all three members of the Technology and Security Committee. The matrix's omission of technology matches the scored evidence. |
-| Macquarie Technology Group | `data/skill_matrices/MAQ_FY26.md` | narrative statement only. No categories table, counts, ratings or per-director attribution in this document. The statement says the matrix is reviewed annually. — company-reported technology count: not published. Directors scored L4+: 2 (A. Tudehope L4(b), executive; Buckingham L4(a), independent). L5+: 0. |
+| Macquarie Technology Group | `data/skill_matrices/MAQ_FY26.md` | bar chart of 7 skills, each split into significant / relevant / some skills or experience. No numbers printed; counts read from measured bar lengths (full bar… — company-reported "Technology & digital": 3 significant, 1 relevant, 1 some. Directors scored L4+: 2 (A. Tudehope L4(b), executive; Buckingham L4(a), independent). L5+: 0. |
 | Megaport | `data/skill_matrices/MP1_FY26.md` | Highly Developed / Moderately Developed. Aggregate counts, printed (grade V). — L5 2 (Adelson, Lad), L4 2 (Reid, Klayko), L2 1, L1 2. 3 "highly developed" in Product Development vs 2 at L5 — closest match between self-assessment and scored evidence in the set so far. |
-| NextDC | `data/skill_matrices/NXT_FY26.md` | narrative statement only. No counts, ratings, categories table or per-director attribution, although the CGS checklist says "NEXTDC discloses a Board skills… — L5 1 (Ibrahim — IBM systems engineer 1981–86), L4 2 (Flynn chemical eng., Smith engineering), L3 1 (Doyle). No director has recent hands-on technical, data-centre engineering or cyber-security experience documented.… |
-| Superloop | `data/skill_matrices/SLC_FY25.md` | qualitative list of skills "currently represented on the Superloop Board". No counts, ratings or per-director attribution. — L5 1 (Clark — software/VFX, not networks), L4 2 (Tyler, Kelton — EE degrees, commercial careers). No director has a documented network-engineering career, so the "Network Engineering" claim is not supported by… |
-| Swoop Holdings | `data/skill_matrices/SWP_FY26.md` | qualitative list of target skills only. No counts, ratings or per-director attribution. Not comparable to Telstra or Megaport. — 1 of 4 directors at L4 (Reid); none at L5+. Board itself flags an IT gap. |
+| NextDC | `data/skill_matrices/NXT_FY26.md` | narrative statement only. No counts, ratings, categories table or per-director attribution, although the CGS checklist says that NEXTDC discloses a Board… — L5 1 (Ibrahim — IBM systems engineer 1981–86), L4 2 (Flynn chemical eng., Smith engineering), L3 1 (Doyle). No director has recent hands-on technical, data-centre engineering or cyber-security experience documented.… |
+| Superloop | `data/skill_matrices/SLC_FY25.md` | qualitative list of skills that the CGS says are currently represented on the Board. No counts, ratings or per-director attribution. — L5 1 (Clark — software/VFX, not networks), L4 2 (Tyler, Kelton — EE degrees, commercial careers). No director has a documented network-engineering career, so the "Network Engineering" claim is not supported by… |
 | Telstra | `data/skill_matrices/TLS_FY26.md` | High competency, knowledge and experience / Extensive experience and knowledge / General working experience and knowledge. — Technology and digital is the joint-weakest category (1 "high", tied with Sustainability). Scored under the 6-level frame (provisional): 0 NEDs at L5+, 1 at L4 (Blok). See `data/cv/TLS.md`. |
 | TPG Telecom | `data/skill_matrices/TPG_FY25.md` | High / Medium / Lower level of competency, knowledge and experience. One icon per director, unnamed. — 7 of 10 self-rate "high" in Technology; under the frame, 0 directors at L5+, 2 at L4 (Berroeta, Otty). Largest self-assessment gap found so far. |
 
@@ -174,23 +173,25 @@ Per company, from public data: APNIC RDAP (registered resources), RIPEstat (rout
 
 | Company | ASNs | IPv4 blocks registered | IPv6 blocks registered | IPv4 prefixes routed | IPv6 prefixes routed | ROAs in IPv4 space | ROAs in IPv6 space | RPKI valid / invalid / not-found (origin+prefix pairs) | ASNs with ASPA |
 |---|---|---|---|---|---|---|---|---|---|
-| Telstra | 14 | 95 | 3 | 775 | 9 | 152 | 186 | 613 / 0 / 171 | 3 |
-| TPG Telecom | 16 | 998 | 10 | 4652 | 415 | 364 | 0 | 586 / 0 / 4481 | 0 |
-| Aussie Broadband | 4 | 27 | 4 | 385 | 19 | 33 | 14 | 383 / 0 / 24 | 0 |
-| Superloop | 24 | 77 | 6 | 234 | 17 | 267 | 4 | 226 / 0 / 27 | 0 |
+| Telstra | 14 | 95 | 3 | 772 | 9 | 152 | 186 | 614 / 0 / 167 | 3 |
+| TPG Telecom | 16 | 998 | 10 | 4650 | 417 | 385 | 0 | 1862 / 0 / 3205 | 0 |
+| Aussie Broadband | 4 | 27 | 4 | 459 | 20 | 33 | 14 | 395 / 63 / 24 | 0 |
+| Superloop | 24 | 77 | 6 | 232 | 21 | 267 | 4 | 223 / 4 / 26 | 0 |
 | NextDC | 2 | 3 | 2 | 8 | 1 | 0 | 0 | 0 / 0 / 9 | 0 |
 | Megaport | 6 | 5 | 2 | 0 | 0 | 5 | 5 | 0 / 0 / 0 | 0 |
-| Macquarie Technology Group | 8 | 16 | 2 | 158 | 11 | 34 | 13 | 129 / 1 / 39 | 0 |
+| Macquarie Technology Group | 8 | 16 | 2 | 165 | 11 | 34 | 13 | 144 / 0 / 32 | 0 |
 | DigiCo Infrastructure REIT | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 / 0 / 0 | 0 |
 | Swoop Holdings | 12 | 38 | 11 | 134 | 8 | 90 | 7 | 110 / 1 / 31 | 0 |
-| Pentanet | 3 | 9 | 3 | 48 | 8 | 29 | 23 | 56 / 0 / 0 | 3 |
+| Pentanet | 4 | 9 | 3 | 51 | 9 | 27 | 24 | 60 / 0 / 0 | 3 |
 | Comms Group | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 / 0 / 0 | 0 |
 | AUCyber (formerly Sovereign Cloud Holdings) | 1 | 4 | 1 | 6 | 2 | 8 | 2 | 8 / 0 / 0 | 0 |
-| 5G Networks | 18 | 52 | 16 | 141 | 19 | 87 | 29 | 139 / 1 / 21 | 0 |
-| Tuas | 1 | 4 | 1 | 24 | 15 | 27 | 11 | 35 / 0 / 4 | 0 |
+| 5G Networks | 18 | 52 | 16 | 141 | 19 | 87 | 29 | 138 / 1 / 21 | 0 |
+| Tuas | 1 | 4 | 1 | 25 | 15 | 27 | 11 | 36 / 0 / 4 | 0 |
 | Chorus | 2 | 1 | 1 | 5 | 1 | 2 | 3 | 7 / 0 / 0 | 2 |
-| Spark New Zealand | 16 | 74 | 4 | 653 | 91 | 13 | 1 | 23 / 0 / 721 | 0 |
-| Infratil | 22 | 46 | 7 | 93 | 6 | 177 | 13 | 85 / 0 / 14 | 0 |
+| Spark New Zealand | 16 | 74 | 4 | 612 | 85 | 14 | 1 | 22 / 0 / 675 | 0 |
+| Infratil | 20 | 46 | 7 | 87 | 6 | 177 | 13 | 82 / 0 / 11 | 0 |
+| Optus (Singtel Optus Pty Limited) | 61 | 74 | 2 | 585 | 120 | 706 | 121 | 547 / 51 / 107 | 0 |
+| Vocus Group | 52 | 100 | 17 | 303 | 28 | 216 | 35 | 240 / 5 / 86 | 3 |
 
 ## Appendix A. The level system
 
@@ -292,19 +293,21 @@ Each file below records the source URLs, retrieval date, evidence tier and the e
 - `data/src/CYB_AR2026.md` — Source: AUCyber Limited (formerly Sovereign Cloud Holdings) FY26 Appendix 4E/Annual Report and Corporate Governance Statement 2026
 - `data/src/DGT_AR2026.md` — Source: DigiCo Infrastructure REIT 2026 Annual Report, FY26 CGS, S&P March 2026 rebalance
 - `data/src/IFT_AR2026.md` — Source: Infratil Annual Report 2026 and board announcement (18 Jun 2026)
-- `data/src/MAQ_AR2025.md` — Source: Macquarie Technology 2025 Annual Report and 2025–26 board announcements
+- `data/src/MAQ_AR2025.md` — Source: Macquarie Technology 2025 Annual Report, 2025 Notice of AGM and 2025–26 board announcements
 - `data/src/MAQ_AR2026.md` — Source: Macquarie Technology Group Annual Report for the year ended 30 June 2026 (Appendix 4E version)
-- `data/src/MP1_AR2026.md` — Source: Megaport FY26 Annual Report, FY26 CGS, board updates Dec 2025–Jul 2026, Equinix 2000 S-1
+- `data/src/MAQ_AR2026_full.md` — Source: Macquarie Technology Group Annual Report 2026 (to shareholders) and 2026 Notice of AGM
+- `data/src/MP1_AR2026.md` — Source: Megaport FY26 Annual Report, FY26 CGS and 2026 skills matrix, board updates Dec 2025–Jul 2026, 2026 Notice of AGM, Equinix 2000 S-1
 - `data/src/NXT_AR2026.md` — Source: NextDC FY26 Annual Report and FY26 Corporate Governance Statement
 - `data/src/NXT_WEB_interconnectivity.md` — NXT: NEXTDC "Interconnectivity Solutions" web page
 - `data/src/OPTUS_REL_2025-10-23.md` — OPTUS: Optus media release, 23 Oct 2025 (CFO and CIO transitions)
 - `data/src/OPTUS_SENATE_2025.md` — OPTUS: Optus submission, Senate Environment and Communications Committee (Triple Zero outage)
 - `data/src/OPTUS_WEB_board.md` — OPTUS: Optus "Our Board and Executive Team" page
 - `data/src/SLC_AR2025.md` — Source: Superloop 2025 Annual Report, 2025 CGS, board change June 2025
+- `data/src/SLC_AR2026.md` — Source: Superloop Annual Report 2026 (FY26)
 - `data/src/SPK_AR2026.md` — Source: Spark New Zealand FY26 Annual Report and Annual Corporate Governance Statement
 - `data/src/SWP_AR2026.md` — Source: Swoop Holdings 2026 Annual Report, 2026 Corporate Governance Statement, AGM notice
-- `data/src/TLS_AR2026.md` — Source: Telstra Annual Report 2026 — Board of Directors (pp.34–37)
+- `data/src/TLS_AR2026.md` — Source: Telstra Annual Report 2026 — Board of Directors (pp.34–36) and senior management (p.37)
 - `data/src/TLS_CGS2026.md` — Source: Telstra 2026 Corporate Governance Statement
-- `data/src/TPG_AR2025.md` — Source: TPG Telecom 2025 Annual Report, FY25 Corporate Governance Statement, 2026 board announcements
+- `data/src/TPG_AR2025.md` — Source: TPG Telecom 2025 Annual Report, FY25 Corporate Governance Statement, 2026 board announcements, company board page
 - `data/src/TUA_AR2026.md` — Source: Tuas Limited FY26 Appendix 4E/Annual Report and Corporate Governance Statement
 - `data/src/VOCUS_WEB_board.md` — VOCUS: Vocus website, board page and director profiles

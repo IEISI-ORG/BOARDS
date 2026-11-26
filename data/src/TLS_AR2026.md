@@ -1,70 +1,39 @@
-# Source: Telstra Annual Report 2026 — Board of Directors (pp.34–37)
+# Source: Telstra Annual Report 2026 — Board of Directors (pp.34–36) and senior management (p.37)
 
-- **Document:** Telstra Annual Report 2026 (FY ended 30 Jun 2026), lodged with ASX 13 Aug 2026 with Appendix 4E
-- **URLs:** https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026-spread.pdf ; ASX lodgement https://announcements.asx.com.au/asxpdf/20260813/pdf/072pt28bmdvlr1.pdf
-- **Evidence tier:** 1 · **Retrieved:** 2026-09-30 · **Raw files:** deleted after extraction (re-download from URLs above)
+- **Document 1 (Tier 1):** Telstra Annual Report 2026 (financial year ended 30 Jun 2026), lodged with ASX 13 Aug 2026 with Appendix 4E. Single-page edition, 220 pp. (PDF created 12 Aug 2026). Pages relied on: Board of Directors pp.34–36, Senior management team p.37, Directors' Report p.39, meeting attendance p.40.
+  - **URL (company website):** https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026.pdf (linked from https://www.telstra.com.au/aboutus/investors/governance-at-telstra). Spread edition of the same report: https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-annual-report-2026-spread.pdf
+  - **Retrieved:** automatically from the company website on 2026-11-26.
+- **Document 2 (Tier 1):** Notice of 2026 Annual General Meeting, Chair's letter dated 31 Aug 2026 (AGM 13 Oct 2026). 16 pp. Pages relied on: Chair's letter pp.1–2.
+  - **URL (company website):** https://www.telstra.com.au/content/dam/tcom/about-us/investors/pdf-g/telstra-agm-nom-2026.pdf (linked from https://www.telstra.com.au/aboutus/investors/annual-general-meeting)
+  - **Retrieved:** automatically from the company website on 2026-11-26.
+- **Document 3 (Tier 1, not on company site):** ASX release, 31 Aug 2026, "Bridget Loudon-Harris to step down from the Telstra Board". Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260831/pdf/073grvjx79fkwr.pdf. Facts paraphrased; no quoted text.
+- **Site terms:** robots.txt blocks a named list of AI crawlers but not other agents and not the investor paths; the website Terms of Use (09 Nov 2023) have no clause on automated access, and the Copyright and Trade Mark Notice permits viewing in a browser and prohibits reproduction without consent (see unpublished project notes). **Facts paraphrased; no extracts.**
 - **Committee key:** B Board · A Audit · R Risk and Sustainability · N Nomination · P People and Remuneration
+- **Raw files:** deleted after extraction.
 
 ## Summary
 - 9 directors: Chair Dunn, CEO Brady, 7 other NEDs. No technology committee.
-- Elana Rubin AM retired 20 Mar 2026; Holly Kramer appointed same day.
-- No mention of Bridget Loudon retiring (report claim E21 unconfirmed by this source).
-- Only network-operations line experience on the board: Eelco Blok (KPN Network Operations; Dutch National Cyber Security Council co-chair 2011–17).
-- Management (not board): Kim Krogh Andersen, GE Network, Product & Technology (NPT, formed 2026); Shailin Sehgal (GE Global Networks & Technology) left 30 Jun 2026; Steven Worrall CEO Telstra Digital Infrastructure (joined Sep 2025).
+- Elana Rubin AM retired 20 Mar 2026; Holly Kramer appointed the same day (AR p.39).
+- The Annual Report does not mention Bridget Loudon stepping down (report claim E21 is not confirmed by this document; see Document 2).
+- Network-operations line experience on the board: Eelco Blok (KPN businesses including Network Operations; co-Chair of the Dutch National Cyber Security Council 2011–17). No other director biography lists network-operations line roles.
+- Management (not board), AR p.37: Kim Krogh Andersen, Group Executive Network, Product and Technology (NPT, a combined division formed in 2026); Shailin Sehgal, Group Executive Global Networks & Technology, left Telstra on 30 Jun 2026; Steven Worrall, CEO Telstra Digital Infrastructure, joined Telstra in Sep 2025.
 
-## Director biographies (extract; PDF column order, so name/degree lines follow each bio)
+## Directors (AR pp.34–36, paraphrased)
 
-```text
-Non-executive Director appointed on 12 April 2016, Chair effective 17 October 2023 and last re-elected on 14 October 2025.
-Chair of the Nomination Committee and member of the Audit Committee.
-Previously Chair of the Audit and Risk Committee from 2019 to 2023.
-Craig was Chief Executive Officer and Managing Director of AMP from 2008 to 2013 and held various roles at AMP in a 13-year career including Managing Director of AMP Financial Services, Managing Director for AMP Bank and head of Corporate Strategy and M&A.
-Previously, he was at Colonial Mutual Group from 1991 to 2000, including Managing Director for EON CMB Life Insurance in Malaysia and senior roles in Group Strategy, M&A and Finance.
-Other directorships and appointments Chair, Global Mentors Group (Australia and NZ) (from 2025), RedKite (from 2024) and Acenda Group (from 2025).
-Craig W Dunn BCom, FCA B N A Maxine Brenner BA, LLB B R P N Non-executive Director appointed on 17 February 2023 and elected on 17 October 2023.
-Chair of the Risk and Sustainability Committee and member of the People and Remuneration Committee and the Nomination Committee.
-Previously Chair of the Audit and Risk Committee from 2023 to 2025.
-Maxine is a former Managing Director of Investment Banking at Investec Bank (Australia) Limited.
-Roy H Chestnutt BSc, BA, MBA B R N Non-executive Director appointed on 11 May 2018 and last re-elected on 15 October 2024.
-Member of the Risk and Sustainability Committee and the Nomination Committee.
-Most recently he was Executive Vice President, Chief Strategy Officer for Verizon Communications and has held leadership positions with other leading firms including Motorola, Grande Communications, Sprint-Nextel and AirTouch.
-Roy has been a Director for international industry association GSMA and is a former chair of the Chief Strategy Officers Group including 25 global strategists from the world’s leading wireless carriers.
-Vicki Brady became the CEO and Managing Director of Telstra on 1 September 2022.
-Vicki joined Telstra in 2016 and was most recently Chief Financial Officer and Strategy & Finance Group Executive.
-She has also held roles as Group Managing Director, Sales & Service and Group Managing Director, Consumer.
-Vicki Brady MScM (Stanford GSB), BCom (ANU), CA, GAICD B Board of Directors Eelco Blok MS, BBA B N P Non-executive Director appointed on 15 February 2019 and last re-elected on 14 October 2025.
-Member of the People and Remuneration Committee and the Nomination Committee.
-Eelco has almost 35 years of telecommunications experience at Dutch-based landline and mobile telecommunications company, KPN, where he was CEO for seven years until April 2018.
-Eelco started his career in Finance at KPN before becoming responsible for several businesses including Carrier Services, Corporate Networks and Network Operations.
-In 2006 he was appointed a member of the KPN Board of Management, where he was consecutively responsible for the Fixed Division, Business Market – Wholesale – Operations and Mobile International.
-He was appointed CEO in April 2011.
-From 2011 to 2017 Eelco was co-Chairman of the Dutch National Cyber Security Council an advisory body of the Dutch government.
-Other directorships and appointments Chair of the Supervisory Boards of Hanab (from 2025) and Fairphone (from 2023, member from 2020).
-B Board A Audit Committee R Risk and Sustainability Committee N Nomination Committee P People and Remuneration Committee KEY Denotes Chair of Board/Committee Denotes member of Board/Committee Holly Kramer BA (Hons), MBA B P N Non-executive Director appointed on 20 March 2026.
-Chair of the People and Remuneration Committee and member of the Nomination Committee.
-Holly’s executive career includes Chief Executive Officer of Best & Less, senior executive roles at Telstra for 10 years up to 2009, and at Pacific Brands and Ford Motor Company in Australia and the United States.
-Other directorships and appointments President, Commonwealth Remuneration Tribunal (from 2024) and Chair, McKinnon Foundation (from 2024).
-Board of Directors | Telstra Annual Report 2026 Ming Long AM BEc, LLB, MBA, FCA, DBus (Hon) B A R N Non-executive Director appointed on 1 January 2023 and elected on 17 October 2023.
-Member of the Audit Committee, the Risk and Sustainability Committee, and the Nomination Committee.
-Other directorships and appointments Chair, CSIRO (from 2025, Deputy Chair from 2024-2025).
-Former – Chair, AMP Capital Funds Management Limited (2017–2022) and Diversity Council Australia (Chair 2021–2024, Deputy Chair 2017–2021).
-Director, Committee for Economic Development of Australia (CEDA) (2019–2025).
-David Lamont BCom, CA B A N R Non-executive Director appointed on 3 December 2024 and elected on 14 October 2025.
-Chair of the Audit Committee, and member of the Risk and Sustainability Committee and the Nomination Committee.
-David is an accomplished Chief Financial Officer and business leader, with more than 30 years’ experience in a range of roles with highly respected organisations, including BHP, CSL and Orica.
-He also held the positions of CFO and Executive Director at Minerals and Metals Group and previously served as CFO for several other multinational public companies, including OZ Minerals Limited, PaperlinX Limited and Incitec Pivot Limited.
-```
+| Director | Degrees as stated | Role, appointment, committees | Career facts stated |
+|---|---|---|---|
+| Craig W Dunn | BCom, FCA | NED from 12 Apr 2016; Chair from 17 Oct 2023; last re-elected 14 Oct 2025. Chair of Nomination; member of Audit. Chair of Audit and Risk Committee 2019–2023 (B N A) | More than 25 years in financial services, pan-Asian business and strategic advice. AMP CEO and Managing Director 2008–2013, 13 years at AMP incl. MD of AMP Financial Services, MD of AMP Bank, head of Corporate Strategy and M&A. Colonial Mutual Group 1991–2000 incl. MD of EON CMB Life Insurance (Malaysia) and roles in Group Strategy, M&A and Finance. Member of the Financial System Inquiry (2014) and the Consumer and Financial Literacy Taskforce. Chair of Global Mentors Group (Australia and NZ) (from 2025), RedKite (from 2024), Acenda Group (from 2025); former director of Lion Pty Limited and Lion Global Craft Beverages (2021–2026) |
+| Vicki Brady | MScM (Stanford GSB), BCom (ANU), CA, GAICD | CEO and Managing Director from 1 Sep 2022 (B) | Joined Telstra 2016; previously CFO and Strategy & Finance Group Executive (financial reporting, corporate strategy, risk and internal audit); before that head of Consumer & Small Business (a unit with $14.6 billion income); earlier Group MD Sales & Service and Group MD Consumer. Before Telstra: executive roles at Optus, SingTel and KPMG. Leads the Connected Future 30 strategy; delivered T25. Patron of NATSIAA on behalf of Telstra. Board member, Business Council of Australia (from Jun 2025) and Australian Telecommunications Alliance (from Jan 2026) |
+| Eelco Blok | MS, BBA (field of the MS not stated) | NED from 15 Feb 2019; last re-elected 14 Oct 2025. Member of People and Remuneration and Nomination (B N P) | Almost 35 years at KPN (Dutch fixed and mobile operator); CEO from Apr 2011 for seven years until Apr 2018. Started in Finance at KPN, then responsible for several businesses including Carrier Services, Corporate Networks and Network Operations. KPN Board of Management from 2006, responsible in turn for the Fixed Division, Business Market – Wholesale – Operations, and Mobile International. Co-Chairman of the Dutch National Cyber Security Council (advisory body to the Dutch government) 2011–2017. GSMA director 2017 – Apr 2018. Director OTE Group (from 2019); former Supervisory Board member Signify NV (2017–2022). Chair of the Supervisory Boards of Hanab (from 2025) and Fairphone (from 2023, member from 2020); Supervisory Board of Feyenoord Rotterdam (from 2023); Board Advisor Glasfaser Plus and Glow Financial Services (from 2022); former Board Advisor Spotzer Digital (2023–2026) |
+| Maxine Brenner | BA, LLB | NED from 17 Feb 2023; elected 17 Oct 2023. Chair of Risk and Sustainability; member of People and Remuneration and Nomination. Chair of Audit and Risk Committee 2023–2025 (B R P N) | Over 20 years of board experience in ASX top-20 companies. Background in corporate advisory, finance and regulatory sectors. Former MD of Investment Banking at Investec Bank (Australia); corporate lawyer at Freehill Hollingdale & Page; lecturer in the Faculty of Law at UNSW and the University of Sydney. Director Brambles (from 2024) and Woolworths Group (from 2020); former director Origin Energy (2013–2025) and Qantas (2013–2024). Member of UNSW Council |
+| Roy H Chestnutt | BSc, BA, MBA (fields not stated) | NED from 11 May 2018; last re-elected 15 Oct 2024. Member of Risk and Sustainability and Nomination (B R N) | More than 30 years of direct telecommunications experience. Most recently EVP and Chief Strategy Officer, Verizon Communications (almost five of the last six years at Verizon as head of strategy: business development, joint ventures, strategic investments, acquisitions and divestitures). Leadership roles at Motorola, Grande Communications, Sprint-Nextel and AirTouch. Former GSMA director; former chair of the Chief Strategy Officers Group (25 wireless-carrier strategists). Director Digital Turbine (from 2018); former director Intelsat (2022–2025); Board of Advisors, Accenture Luminary (2021–2025). Senior advisor Alvarez & Marsal (from Jul 2025) and Tillman Global Holdings; Board Advisor LotusFlare (from 2019) |
+| Holly Kramer | BA (Hons), MBA | NED from 20 Mar 2026. Chair of People and Remuneration; member of Nomination (B P N) | More than 35 years in retail, telecommunications, manufacturing and digital sectors. CEO of Best & Less; senior executive roles at Telstra for 10 years up to 2009; Pacific Brands; Ford Motor Company (Australia and US). Has chaired remuneration, sustainability, and audit and risk committees. Director ANZ Group Holdings (from 2023) and Fonterra (from 2020); former director Woolworths Group (2016–2025) and Endeavour Group (2021–2023). President, Commonwealth Remuneration Tribunal (from 2024); Chair, McKinnon Foundation (from 2024); Bain & Company Advisory Council (from 2021); Senior Advisor, Pollination Group (from 2023) |
+| David Lamont | BCom, CA | NED from 3 Dec 2024; elected 14 Oct 2025. Chair of Audit; member of Risk and Sustainability and Nomination (B A N R) | More than 30 years in finance roles. BHP CFO 2020–2024; CSL CFO 2015–2020; CFO and Executive Director at Minerals and Metals Group; CFO of OZ Minerals, PaperlinX and Incitec Pivot. Expertise stated in capital management, project risk assessment, cost management, debt and capital markets. Director APA Group (from 2024). Board of Management, Epworth Medical Foundation (from 2026); President, Financial Executives Institute of Australia (director 2013–2024, President from 2025); Director, Geelong Cats Foundation (from 2021) |
+| Ming Long AM | BEc, LLB, MBA, FCA, DBus (Hon) | NED from 1 Jan 2023; elected 17 Oct 2023. Member of Audit, Risk and Sustainability, and Nomination (B A R N) | Over a decade of board experience in real estate, infrastructure, funds and investment management; senior executive roles in listed and private-equity-owned organisations. Steering committee of the AICD Climate Governance Initiative; member of the ASIC Corporate Governance Consultative Panel. Member of the Order of Australia (2020). Chair of CSIRO (from 2025; Deputy Chair 2024–2025). Director IFM Investors (from 2022) and QBE Insurance (Auspac) (from 2019). Former Chair AMP Capital Funds Management (2017–2022) and Diversity Council Australia (Chair 2021–2024, Deputy Chair 2017–2021); former director CEDA (2019–2025); former member AASB S2 Implementation Advisory Panel (2025–2026) |
+| Bridget Loudon | BCom (University College Galway) | NED from 14 Aug 2020; last re-elected 17 Oct 2023. Member of People and Remuneration and Nomination (B P N) | Founder and CEO of Expert360 (founded 2013), a skilled-talent platform that uses vetting and matching technology to connect companies with consultants, project managers, data analysts and developers. Before that, management consultant at Bain & Co, Sydney (strategy and transformation for ASX 50 clients in retail, consumer, mining and education). Director, Expert 360 Pty Ltd (from 2013) and E360 Holdings Pty Ltd (from 2019) |
 
-## Added 2026-10-01: Loudon-Harris retirement (Tier 1)
+## Loudon-Harris retirement (Documents 2 and 3)
 
-- **ASX release, 31 Aug 2026, "Bridget Loudon-Harris to step down from the Telstra Board"**: https://announcements.asx.com.au/asxpdf/20260831/pdf/073grvjx79fkwr.pdf
-- **Notice of 2026 AGM, 31 Aug 2026**: https://announcements.asx.com.au/asxpdf/20260831/pdf/073grxrb7b4dwd.pdf (AGM 13 Oct 2026)
-
-```text
-Monday, 31 August 2026: Telstra Chair Craig Dunn today announced Bridget Loudon-Harris will step down from the Telstra Board, effective from the conclusion of the 2026 Annual General Meeting on 13 October 2026.
-Ms Loudon-Harris has served six years as a Director, since being appointed to the Board in October 2020, and has been a member of the People and Remuneration Committee since October 2022.
-Mr Dunn thanked Ms Loudon-Harris for her very significant contribution to the company through a period that saw Telstra return to growth, continue its transformation and respond to significant disruption and rapid technological change.
-"Bridget deeply understands the critical role we play in connecting people, communities and businesses across Australia, and the importance of Telstra remaining a global leader in telecommunications technology and innovation,” Mr Dunn said.
-```
-
-Note: the release says she was appointed "in October 2020"; the Annual Report 2026 says 14 August 2020.
+- **Notice of 2026 AGM (company website), Chair's letter dated 31 Aug 2026:** Bridget Loudon told the Board of a decision not to stand for re-election and will retire from the Board at the conclusion of the AGM on 13 Oct 2026. The letter says Loudon has served six years and has been a member of the People and Remuneration Committee and the Nomination Committee. Holly Kramer stands for election; Maxine Brenner and Ming Long stand for re-election.
+- **ASX release, 31 Aug 2026 (lodged with ASX, not fetched again; paraphrased):** announces that Bridget Loudon-Harris will step down from the Board effective at the conclusion of the 13 Oct 2026 AGM; states an appointment in October 2020 and membership of the People and Remuneration Committee since October 2022.
+- **Date note:** the release gives an appointment in October 2020; the Annual Report 2026 (p.36) gives 14 August 2020.

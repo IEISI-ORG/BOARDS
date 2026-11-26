@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|---|
 | Craig W Dunn | Chair; NED 12 Apr 2016, Chair 17 Oct 2023 | BCom, FCA | AMP CEO 2008–13; Colonial Mutual; financial services | 1 | V | ✔ |
 | Vicki Brady | CEO & MD; 1 Sep 2022 | MScM (Stanford GSB), BCom (ANU), CA, GAICD | Telstra CFO; Consumer & Small Business; Optus, SingTel, KPMG | 2 | V | ✔ |
-| Eelco Blok | NED; 15 Feb 2019 | MS, BBA | KPN ~35 yrs, CEO 2011–18; started in Finance; "responsible for several businesses including Carrier Services, Corporate Networks and Network Operations"; KPN Board of Mgmt for Fixed, "Business Market – Wholesale – Operations"; co-Chair Dutch National Cyber Security Council 2011–17 | 4 | V | ✔ (MS field not stated) |
+| Eelco Blok | NED; 15 Feb 2019 | MS, BBA | KPN ~35 yrs, CEO 2011–18; started in Finance; responsible for several KPN businesses including Carrier Services, Corporate Networks and Network Operations; KPN Board of Mgmt for Fixed and for Business Market, Wholesale and Operations; co-Chair Dutch National Cyber Security Council 2011–17 | 4 | V | ✔ (MS field not stated) |
 | Maxine Brenner | NED; 17 Feb 2023 | BA, LLB | Investment banking (Investec), corporate law, law lecturer | 1 | V | ✔ |
 | Roy H Chestnutt | NED; 11 May 2018 | BSc, BA, MBA | 30+ yrs telco; Verizon EVP & CSO; Motorola, Sprint-Nextel, AirTouch; GSMA director | 2 | V | ✔ (C). L2 supported by Tier 1 career; BSc field not stated → would be L4 with a public source showing a technical field |
 | Holly Kramer | NED; 20 Mar 2026 | BA (Hons), MBA | Best & Less CEO; Telstra senior exec 10 yrs to 2009; Pacific Brands, Ford | 2 | V | ✔ |

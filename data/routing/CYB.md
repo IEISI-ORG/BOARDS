@@ -1,10 +1,10 @@
-# Routing security and IPv6 — CYB (AUCyber, formerly Sovereign Cloud Holdings)
+# Routing security and IPv6 — CYB
 
 Numbers only. Each figure lists its source, the exact URL queried and the UTC retrieval time.
 
 ## Registry holder(s) and allocations (APNIC RDAP)
 
-- **Sovereign Cloud Australia Pty Ltd** (ORG-SCAP1-AP) — 1 ASNs; 4 IPv4 blocks; 1 IPv6 blocks. Source: https://rdap.apnic.net/entity/ORG-SCAP1-AP (retrieved 2026-10-01T01:38:55Z)
+- **Sovereign Cloud Australia Pty Ltd** (ORG-SCAP1-AP) — 1 ASNs; 4 IPv4 blocks; 1 IPv6 blocks. Source: https://rdap.apnic.net/entity/ORG-SCAP1-AP (retrieved 2026-11-26T09:08:46Z)
 
 ## Totals
 
@@ -15,7 +15,7 @@ Numbers only. Each figure lists its source, the exact URL queried and the UTC re
 | IPv6 blocks registered | 1 | APNIC RDAP |
 | IPv4 prefixes routed (originated by these ASNs) | 6 | RIPEstat announced-prefixes |
 | IPv6 prefixes routed | 2 | RIPEstat announced-prefixes |
-| ROAs (VRPs) inside registered IPv4 blocks | 8 | https://rpki.cloudflare.com/rpki.json (version 2026-10-01T01:02:14Z; retrieved 2026-10-01T01:27:49Z) |
+| ROAs (VRPs) inside registered IPv4 blocks | 8 | https://rpki.cloudflare.com/rpki.json (version 2026-11-26T08:23:45Z; retrieved 2026-11-26T08:52:48Z) |
 | ROAs (VRPs) inside registered IPv6 blocks | 2 | same |
 | RPKI status of announcements, valid / invalid / not-found (counted per origin-ASN + prefix pair) | 8 / 0 / 0 | route-origin validation (RFC 6811) of RIPEstat prefixes against the RPKI data set above |
 | ASNs with an ASPA object | 0 of 1 | https://rpki.cloudflare.com/rpki.json (`aspas`) |
@@ -29,6 +29,6 @@ Numbers only. Each figure lists its source, the exact URL queried and the UTC re
 
 ## Source queries
 
-- AS137455: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137455 (2026-10-01T01:39:01Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU137455 (2026-10-01T01:39:04Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU137455 (2026-10-01T01:39:05Z)
+- AS137455: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS137455 (2026-11-26T09:08:48Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU137455 (2026-11-26T09:08:53Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU137455 (2026-11-26T09:08:54Z)
 
 APNIC Labs data: "(c) APNIC Pty/Ltd. re-use with attribution permitted". RIPEstat data used under the RIPEstat Service Terms and Conditions.

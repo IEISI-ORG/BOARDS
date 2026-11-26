@@ -272,7 +272,7 @@
   "independent": "Y",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; CGS 2025"
+  "sources": "SLC AR2025; CGS 2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -283,7 +283,7 @@
   "independent": "N",
   "level": "4",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; CGS 2025"
+  "sources": "SLC AR2025; CGS 2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -294,7 +294,7 @@
   "independent": "Y",
   "level": "4",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; CGS 2025"
+  "sources": "SLC AR2025; CGS 2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -305,7 +305,7 @@
   "independent": "Y",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; NoM 2025"
+  "sources": "SLC AR2025; NoM 2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -316,7 +316,7 @@
   "independent": "Y",
   "level": "1",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; NoM 2025"
+  "sources": "SLC AR2025; NoM 2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -327,7 +327,7 @@
   "independent": "Y",
   "level": "5",
   "evidence_grade": "V",
-  "sources": "SLC AR2025; AMPAS 2010 Sci-Tech; AWN Oct 2022"
+  "sources": "SLC AR2025; AMPAS 2010 Sci-Tech; AWN Oct 2022; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -338,7 +338,7 @@
   "independent": "Y",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "SLC AR2025"
+  "sources": "SLC AR2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -349,7 +349,7 @@
   "independent": "Y",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "SLC AR2025"
+  "sources": "SLC AR2025; SLC AR2026"
  },
  {
   "exchange": "ASX",
@@ -525,7 +525,7 @@
   "independent": "Y",
   "level": "3",
   "evidence_grade": "V",
-  "sources": "MAQ AR2025; ASX 2025-26; MAQ AR2026 (App4E)"
+  "sources": "MAQ AR2025; ASX 2025-26; MAQ AR2026 (App4E); MAQ AR2026 + NOM 2026"
  },
  {
   "exchange": "ASX",
@@ -536,7 +536,7 @@
   "independent": "Y",
   "level": "4",
   "evidence_grade": "V",
-  "sources": "MAQ AR2025; ASX 2025-26; MAQ AR2026 (App4E)"
+  "sources": "MAQ AR2025; ASX 2025-26; MAQ AR2026 (App4E); MAQ AR2026 + NOM 2026"
  },
  {
   "exchange": "ASX",
@@ -547,7 +547,7 @@
   "independent": "Y",
   "level": "1",
   "evidence_grade": "V",
-  "sources": "MAQ AR2025; ASX 2026"
+  "sources": "MAQ AR2025; ASX 2026; MAQ AR2026 + NOM 2026"
  },
  {
   "exchange": "ASX",
@@ -558,7 +558,7 @@
   "independent": "N",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "MAQ AR2025; ASX 2026"
+  "sources": "MAQ AR2025; ASX 2026; MAQ AR2026 + NOM 2026"
  },
  {
   "exchange": "ASX",
@@ -569,7 +569,7 @@
   "independent": "N",
   "level": "4",
   "evidence_grade": "V",
-  "sources": "MAQ AR2025; ASX 2026"
+  "sources": "MAQ AR2025; ASX 2026; MAQ AR2026 + NOM 2026"
  },
  {
   "exchange": "NZX/ASX",
@@ -668,7 +668,7 @@
   "independent": "N",
   "level": "2",
   "evidence_grade": "V",
-  "sources": "SWP AR2026; SWP CGS FY26"
+  "sources": "SWP AR2026"
  },
  {
   "exchange": "ASX",
@@ -679,7 +679,7 @@
   "independent": "N",
   "level": "1",
   "evidence_grade": "V",
-  "sources": "SWP AR2026; SWP CGS FY26"
+  "sources": "SWP AR2026"
  },
  {
   "exchange": "ASX",
@@ -687,10 +687,10 @@
   "company": "Swoop Holdings",
   "cohort": "SmallCap",
   "director": "William (Paul) Reid",
-  "independent": "N",
+  "independent": "",
   "level": "4",
   "evidence_grade": "V",
-  "sources": "SWP AR2026; SWP CGS FY26"
+  "sources": "SWP AR2026"
  },
  {
   "exchange": "ASX",
@@ -698,10 +698,10 @@
   "company": "Swoop Holdings",
   "cohort": "SmallCap",
   "director": "Janine Rolfe",
-  "independent": "Y",
+  "independent": "",
   "level": "1",
   "evidence_grade": "V",
-  "sources": "SWP AR2026; SWP CGS FY26"
+  "sources": "SWP AR2026"
  },
  {
   "exchange": "ASX",

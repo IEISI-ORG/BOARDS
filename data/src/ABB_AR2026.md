@@ -1,101 +1,65 @@
 # Source: Aussie Broadband FY26 Annual Report, FY26 CGS, 2026 board announcements, 2026 Notice of AGM
 
-- **Documents (Tier 1, ASX):**
-  - FY26 Annual Report, 24 Aug 2026 — https://announcements.asx.com.au/asxpdf/20260824/pdf/0733840jsflh4f.pdf (Directors' report pp.78–80)
-  - FY26 Corporate Governance Statement and Appendix 4G, 24 Aug 2026 — https://announcements.asx.com.au/asxpdf/20260824/pdf/07339hsmf7ljqd.pdf (Annexure A skills matrix, CGS p.21)
-  - Resignation of NED (Barclay), 23 Feb 2026 — https://announcements.asx.com.au/asxpdf/20260223/pdf/06wlxd3rxzv78y.pdf
-  - Board Update (Britt), 24 Mar 2026 — https://announcements.asx.com.au/asxpdf/20260324/pdf/06xqzq0znyzg6h.pdf
-  - New NED (Rousselot), 3 Sep 2026 — https://announcements.asx.com.au/asxpdf/20260903/pdf/073nrq0csqx1lt.pdf
-  - Notice of AGM, 21 Sep 2026 — https://announcements.asx.com.au/asxpdf/20260921/pdf/0749wg1b23czsx.pdf
-- **Retrieved:** 2026-09-30 · **Raw files:** deleted after extraction
+- **Documents (Tier 1).** None of the six could be fetched from an agent-open company host on 2026-11-26 (see unpublished project notes). Facts are paraphrased from copies lodged with ASX, obtained before 2026-10-01 and **not fetched again**.
+  - **FY26 Annual Report**, 24 Aug 2026; Directors' report pp.78–80. Company link: https://www.aussiebroadband.com.au/investor-centre/ ("Download annual report") points to https://wcsecure.weblink.com.au/clients/aussiebroadband/v2/headline.aspx?headlineid=3699492 (WebLink host, not used: its terms bar automated extraction). Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260824/pdf/0733840jsflh4f.pdf
+  - **FY26 Corporate Governance Statement and Appendix 4G**, 24 Aug 2026; Annexure A skills matrix, CGS p.21. Company link: investor centre "Corporate Governance Statement" points to https://resources.aussiebroadband.com.au/assets/share/asset/dweckretug (version not shown; host not used: robots.txt `Disallow: /`). Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260824/pdf/07339hsmf7ljqd.pdf
+  - **Board Changes: Resignation of Non-Executive Director (Barclay)**, 23 Feb 2026. Not on company site. Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260223/pdf/06wlxd3rxzv78y.pdf
+  - **Board Update (Britt)**, 24 Mar 2026. Not on company site. Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260324/pdf/06xqzq0znyzg6h.pdf
+  - **New Non-Executive Director (Rousselot)**, 3 Sep 2026. Not on company site. Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260903/pdf/073nrq0csqx1lt.pdf
+  - **Notice of AGM**, 21 Sep 2026; items 3–4. Not on company site. Lodged with ASX (not fetched again): https://announcements.asx.com.au/asxpdf/20260921/pdf/0749wg1b23czsx.pdf
+- **Company pages used for fact checks (Tier 1), retrieved 2026-11-26:** https://www.aussiebroadband.com.au/investor-centre/ (board list, governance document titles) and https://www.aussiebroadband.com.au/about-us/leadership/ (executive roles).
+- **Site terms:** www.aussiebroadband.com.au robots.txt allows these pages; the Website Terms of Use (https://www.aussiebroadband.com.au/legal/terms-of-use/) have no clause on automated access but bar copying or republishing content unless expressly allowed. **Facts only; no extracts.**
+- **First retrieved:** 2026-09-30 (ASX copies) · **Re-checked:** 2026-11-26 (company pages) · **Raw files:** deleted after extraction
 
 ## Summary
-- **Board (4 now; 5 from 6 Oct 2026):** Fitzpatrick (Chair, ind.), Klose (ind.), Adam-Gedge (ind.), Omeros (executive). Rousselot joins 6 Oct 2026 and **"is considered an independent Director by the Board"** (Notice of AGM).
-- **Departures:** Greene retired at AGM 14 Oct 2025; Barclay resigned 23 Feb 2026 (executive chair of Green Square DC; possible re-appointment discussed in ~12 months); Britt resigned 24 Mar 2026, and his Special Technical Advisory Services Agreement "concluded by mutual agreement".
-- **Board search:** "intends to appoint two new Directors" (24 Mar 2026). Rousselot is the first.
-- **Committees:** Audit, Risk and Compliance; People and Community; Nominations. No technology committee. Executive directors are not committee members.
+- **Board (4 at the report date; 5 from 6 Oct 2026):** Fitzpatrick (Chair, independent), Klose (independent), Adam-Gedge (independent), Omeros (executive). Rousselot joins 6 Oct 2026; the Notice of AGM states that the Board considers Rousselot an independent director. The investor centre (2026-11-26) lists all five: Fitzpatrick as Non-Executive Director and Chairman, Klose, Adam-Gedge and Rousselot as Non-Executive Directors, Omeros as Executive Director.
+- **Departures:** Greene retired at the AGM on 14 Oct 2025. Barclay resigned 23 Feb 2026 after taking a fixed-term executive chair role at Green Square DC; the Board and Barclay agreed to discuss possible re-appointment after about 12 months. Britt resigned 24 Mar 2026; the Special Technical Advisory Services Agreement (from March 2025) ended by mutual agreement at the same time.
+- **Board search:** the 24 Mar 2026 release says the Board intends to appoint two new directors. Rousselot is the first.
+- **Committees:** Audit, Risk and Compliance; People and Community; Nominations (charter title on the investor centre: "Nomination Committee Charter"). No technology committee. Omeros (executive director) is a member of Nominations and of no other committee. (The pre-Phase 12 version of this file said executive directors sit on no committee; the AR text it held lists Omeros on Nominations. See Phase 12 notes.)
 - **Director training FY26:** SOCI requirements, directors' duties, cyber security.
 - **AGM:** Friday 23 Oct 2026, 10:00am (Melbourne).
 - **Rousselot degree:** not stated in any ABB document. The report's "Masters in Engineering (École des Ponts), MIT Sloan MBA" is unverified.
 
-## Extract (trimmed to the sentences relied on): Directors (FY26 Annual Report; PDF column order)
+## Directors (FY26 Annual Report, Directors' report pp.78–80; paraphrased)
 
-```text
-Sarah has a wealth of experience as a CEO and Managing Director across several technology and digital businesses in Australia and New Zealand, as well as extensive experience internationally and throughout the Asia-Pacific region.
-With significant leadership experience from over a decade at IBM, where she was the geographic leader across emerging and growth markets, Sarah has also led businesses such as Avanade Australia, Publicis Sapient, and Wipro, which are large-scale businesses across information technology, consulting and digital sectors.
-Sarah is a full-time professional Director and currently serves as a Non-Executive Director of Codan Ltd (ASX:CDA), Bravura Solutions Ltd (ASX:BVS) since 2023, and GrainCorp Ltd (ASX:GNC) since 2025.
-She holds a Bachelor of Business (Accounting) from the Queensland University of Technology, is a Fellow of the Institute of Chartered Accountants Australia and New Zealand, and is a Fellow of the Australian Institute of Company Directors.
-Sarah is Chair of the Audit, Risk and Compliance Committee and a member of the People and Community Committee and the Nominations Committee, and held each of these roles for the entire financial year ended 30 June 2026.
-Sarah Adam-Gedge Non-Executive Director Adrian has extensive operational, financial management and strategic experience gained over a career spanning more than 40 years.
-He has served as a Non-Executive Director of ARB Corporation Limited (ASX:ARB) since 2016.
-Adrian is a Fellow of the Institute of Chartered Accountants in Australia and New Zealand and holds a Bachelor of Commerce from the University of Melbourne.
-Adrian is Chair of the Nominations Committee and a member of the Audit, Risk and Compliance Committee and the People and Community Committee and held each of these roles for the entire financial year ended 30 June 2026.
-Adrian Fitzpatrick Non-Executive Director and Chair Having held senior management roles, including Chief Marketing Officer at GraysOnline and Chief Operating Officer at 12WBT, Sue brings a wealth of knowledge and experience to the Aussie Broadband Board.
-Sue also serves as a Non-Executive Director of Acusensus (ASX:ACE), a role she has held since 2023, and WeWork Australia, since 2025.
-Sue was previously a Non-Executive Director of Nearmap (ASX:NEA), Envirosuite (ASX:EVS), CareerOne Pty Ltd, Carsguide Autotrader Media Solutions Pty Ltd and Chair of Stride Mental Health.
-Sue has a deep understanding of digital business operations, growth strategy, product development, and technology transformation in high-growth businesses.
-Sue holds a Bachelor of Science (Economics) from the Wharton School of the University of Pennsylvania and a Master of Business Administration (Finance, Strategy and Marketing) from the JL Kellogg School of Management at Northwestern University.
-Sue is Chair of the People and Community Committee and a member of the Nominations Committee, and held each of these roles for the entire financial year ended 30 June 2026.
-Sue also became a member of the Audit, Risk and Compliance Committee.
-Sue Klose Non-Executive Director Aussie Broadband Limited | Annual Report 2026 79 Graeme served as a Director on the Aussie Broadband Board until his resignation on 23 February 2026, following his acceptance of an Executive Chair role.
-Graeme served as a member of the Audit, Risk and Compliance Committee and the Nominations Committee during the financial year up until his resignation on 23 February 2026.
-Graeme Barclay Non-Executive Director (resigned 23 February 2026) Michael was appointed to the Aussie Broadband Board since March 2022, following the acquisition of Over The Wire, where he was the Managing Director.
-Following the completion of a Bachelor of Engineering – Electronics (First Class Honours) and Bachelor of IT (with Distinction), Michael worked in senior management roles at GBST and Zurich Insurance (UK) before returning to Brisbane.
-Michael continues in his role as Group Executive Wholesale and CEO of Symbio.
-Michael is a member of the Nominations Committee and held this role for the entire financial year ended 30 June 2026.
-Michael Omeros Executive Director Cheryl Cai has served as Company Secretary since 23 February 2024.
-Cheryl holds a Bachelor of Laws (Honours) and a Bachelor of Arts from the University of Western Australia.
-Company Secretary Phil co-founded Aussie Broadband and, following his retirement as Group Managing Director in March 2025, was appointed as a Non-Executive Director and Special Technical Advisor.
-He continued to serve on the Board until his resignation as a Non-Executive Director, effective 24 March 2026.
-Phil was a member of the Nominations Committee during the financial year until his resignation on 24 March 2026.
-Phillip Britt Non-Executive Director (resigned 24 March 2026) Patrick was a co-founder and general Manager of Westvic Broadband from 2003 before it merged with Wideband Networks in 2008.
-Patrick returned as a Director of Aussie Broadband in 2017 and served on the Board until his retirement at the conclusion of the Annual General Meeting on 14 October 2025.
-Patrick Greene Non-Executive Director (retired 14 October 2025) OVERVIEW SUSTAINABILITY REPORT DIRECTORS’ REPORT FINANCIAL REPORT Aussie Broadband Limited | Annual Report 2026 80
-```
+| Director | Role in AR | Qualifications stated | Career and other roles stated | Committees in FY26 |
+|---|---|---|---|---|
+| Adrian Fitzpatrick | Non-Executive Director and Chair | Bachelor of Commerce (University of Melbourne); Fellow, Chartered Accountants ANZ | More than 40 years of operational, financial management and strategic experience; senior leadership roles at Pitcher Partners and one of its founding partners; NED of ARB Corporation (ASX:ARB) since 2016 | Chair of Nominations; member of Audit, Risk and Compliance and of People and Community; all held for the whole of FY26 |
+| Sue Klose | Non-Executive Director | Bachelor of Science (Economics), Wharton School, University of Pennsylvania; MBA (Finance, Strategy and Marketing), JL Kellogg School of Management, Northwestern University; GAICD | Chief Marketing Officer at GraysOnline; Chief Operating Officer at 12WBT; NED of Acusensus (ASX:ACE) since 2023 and WeWork Australia since 2025; former NED of Nearmap (ASX:NEA), Envirosuite (ASX:EVS), CareerOne Pty Ltd, Carsguide Autotrader Media Solutions Pty Ltd; former Chair of Stride Mental Health. AR describes experience in digital business operations, growth strategy, product development and technology transformation in high-growth businesses | Chair of People and Community; member of Nominations (whole year); also became a member of Audit, Risk and Compliance |
+| Sarah Adam-Gedge | Non-Executive Director | Bachelor of Business (Accounting), Queensland University of Technology; Fellow, Chartered Accountants ANZ; FAICD | CEO and Managing Director roles in technology and digital businesses in Australia and New Zealand; more than a decade at IBM as geographic leader across emerging and growth markets; led Avanade Australia, Publicis Sapient and Wipro (information technology, consulting and digital); full-time professional director; NED of Codan (ASX:CDA), Bravura Solutions (ASX:BVS) since 2023 and GrainCorp (ASX:GNC) since 2025; board of Cricket Australia | Chair of Audit, Risk and Compliance; member of People and Community and of Nominations; all held for the whole of FY26 |
+| Michael Omeros | Executive Director | Bachelor of Engineering – Electronics (First Class Honours); Bachelor of IT (with Distinction) | On the Board since March 2022, after the acquisition of Over The Wire, where Omeros was Managing Director; senior management roles at GBST and Zurich Insurance (UK); 2007–2011 created telecommunications, cloud and IT businesses with Brent Paddon and Jay Binks; in 2015 led the consolidation and ASX listing of businesses under Over The Wire; more than 25 years as entrepreneur, senior executive and director in IT, telecommunications and data; continues as Group Executive Wholesale and CEO of Symbio (leadership page, 2026-11-26: Group Executive Wholesale, CEO Symbio, Executive Director) | Member of Nominations (whole year) |
+| Graeme Barclay | Non-Executive Director (resigned 23 Feb 2026) | not stated | Resigned after accepting an Executive Chair role | Member of Audit, Risk and Compliance and of Nominations until 23 Feb 2026 |
+| Phillip Britt | Non-Executive Director (resigned 24 Mar 2026) | not stated | Co-founder; retired as Group Managing Director in March 2025 and then appointed NED and Special Technical Advisor; the advisory agreement (from March 2025) ended by mutual agreement on resignation | Member of Nominations until 24 Mar 2026 |
+| Patrick Greene | Non-Executive Director (retired 14 Oct 2025) | not stated | Co-founder and general manager of Westvic Broadband from 2003, before its 2008 merger with Wideband Networks; returned as a director in 2017; retired at the end of the AGM on 14 Oct 2025 | not stated |
 
-## Extract (trimmed to the sentences relied on): independence (FY26 CGS 2.3)
+- **Company Secretary:** Cheryl Cai, since 23 Feb 2024; Bachelor of Laws (Honours) and Bachelor of Arts, University of Western Australia.
 
-```text
+## Independence (FY26 CGS 2.3 and Notice of AGM; paraphrased)
+- The Board considers Fitzpatrick independent (Notice of AGM, item 3) and Rousselot independent (item 4). Klose and Adam-Gedge are non-executive directors recorded as independent in the summary above. Omeros is an executive director.
 
-```
+## Skills matrix (FY26 CGS, Annexure A, p.21)
+- The matrix is an image in the CGS. Its counts are recorded in `data/skill_matrices/ABB_FY26.md` from the ASX copy. Not re-checked on 2026-11-26: the company copy sits on a host closed to agents.
 
-## Extract (trimmed to the sentences relied on): Barclay resignation (23 Feb 2026)
+## Board announcements (paraphrased)
 
-```text
-ASX RELEASE Board Changes – Resignation of Non-Executive Director 23 February 2026 Aussie Broadband Limited (ASX:ABB) (“Aussie Broadband” or “the Company”) advises that Graeme Barclay has resigned as a Non-Executive Director of the Company, effective from today, 23 February 2026.
-Considering the increased executive responsibilities associated with this position, Graeme has determined, in conjunction with Aussie Broadband's Chair, that he will not have sufficient capacity to properly fulfil his duties as a Non-Executive Director.
-In reaching this decision, Graeme and the Board have agreed that his resignation is the most appropriate governance outcome for the Company and its shareholders.
-The Board will shortly be commencing a search process to identify a new director with the skills, experience and attributes required by the Board at this time.
-Aussie Broadband Chair, Adrian Fitzpatrick, said: “On behalf of the Board, I thank Graeme for his significant contribution to Aussie Broadband during his short tenure as a Non-Executive Director and wish him well in his new executive role.
-```
+### Barclay resignation, 23 Feb 2026
+- Barclay resigned as a Non-Executive Director effective 23 Feb 2026.
+- Reason given: Barclay had accepted a fixed-term executive chair role at Green Square DC, a privately owned digital infrastructure business, and decided with the Chair that the extra executive load left insufficient capacity for the NED role.
+- The Board and Barclay agreed to discuss possible re-appointment after about 12 months, subject to availability and the Board's needs at that time.
+- The Board said it would shortly start a search for a new director.
 
-## Extract (trimmed to the sentences relied on): Britt resignation (24 Mar 2026)
+### Britt resignation, 24 Mar 2026
+- Britt resigned as a Non-Executive Director effective 24 Mar 2026, by agreement with the Board, because of plans to expand a previously announced regional telecommunications venture in Gippsland.
+- The Special Technical Advisory Services Agreement (from March 2025) would also end by mutual agreement.
+- The Board had started a search and intends to appoint two new directors when it ends.
 
-```text
-ASX RELEASE Board Update 24 March 2026 Aussie Broadband Limited (ASX:ABB) (“Aussie Broadband” or “the Company”) advises that Phillip Britt has resigned as a Non-Executive Director of the Company, effective 24 March 2026.
-Phil and the Aussie Broadband Board have agreed that it is appropriate for Phil to retire from the Board at this time due to plans to expand the scope of Phil’s previously announced regional telecommunications venture in Gippsland.
-Aussie Broadband’s Chair, Adrian Fitzpatrick said: “Phil has been an instrumental part of the Aussie Broadband story, and as a co-founder will always have a special connection to the Company.
-```
+### Rousselot appointment, 3 Sep 2026
+- Jean-Baptiste (JB) Rousselot joins as a Non-Executive Director effective 6 Oct 2026.
+- More than 25 years in telecommunications and digital infrastructure in Australia and New Zealand, across strategy, operations, change and technology transformation, M&A and regulatory engagement.
+- Former CEO of Chorus NZ (CRM system integration; AI work programs). Former C-suite roles at NBN Co, where the release says Rousselot led large-scale network rollouts and operational transformation. The Chair's comment also names executive roles at Telstra.
+- Board experience: FTR Holdings; Telecommunications Forum NZ (NED for 5 years, Chair for one year). Current NED of BAI Communications.
 
-## Extract (trimmed to the sentences relied on): Rousselot appointment (3 Sep 2026)
-
-```text
-1 ASX RELEASE 3 September 2026 Aussie Broadband announces Jean-Baptiste Rousselot as Non-Executive Director The Board of Aussie Broadband (ASX: ABB) is pleased to announce that Jean-Baptiste (JB) Rousselot will be joining the Board as Non-Executive Director, effective 6 October 2026.
-With over 25 years of experience across telecommunications and digital infrastructure in Australia and New Zealand, JB's background combines strategy, operations, change and technology transformation, M&A and regulatory engagement in leadership roles.
-More recently he was CEO of Chorus NZ where he oversaw deep system integration of Customer Relationship Management (CRM) systems and introduced key programs of work relating to AI.
-JB previously held C-suite roles at NBN Co where he has led large scale network rollouts and operational transformation supporting scaling.
-He also has board experience with FTR Holdings and the Telecommunications Forum NZ where he was a Non- Executive Director for 5 years and Chair for a year, among other roles.
-JB is currently a Non-Executive Director at BAI Communications. “JB brings deep expertise across the telecommunications sector with key executive roles at Telstra, NBN Co and Chorus that add valuable industry experience to the Board,” said Aussie Broadband Chair, Adrian Fitzpatrick. “JB’s appointment comes at a time when Aussie Broadband is driving for organic and inorganic growth as we execute on our recent […]
-```
-
-## Extract (trimmed to the sentences relied on): Notice of AGM, items 3–4
-
-```text
-Adrian has served as Chair of the Board since 1 July 2020, is a member of the Audit, Risk and Compliance Committee and the People and Community Committee, and is Chair of the Nominations Committee.
-Adrian is a Fellow of Chartered Accountants Australia and New Zealand and holds a Bachelor of Commerce from the University of Melbourne.
-Adrian is considered an independent Director by the Board.
-Item 4: Election of Jean-Baptiste Rousselot as Director Jean-Baptiste (JB) was appointed as a Non-executive Director effective 6 October 2026.
-He has held senior leadership and CEO roles with Telstra, NBN Co and Chorus, leading significant network, technology and operational transformation programs.
-JB also has governance experience through a number of directorships and industry body roles, including as a Non-Executive Director of the Telecommunications Forum of New Zealand.
-JB is considered an independent Director by the Board.
-```
+### Notice of AGM, 21 Sep 2026, items 3–4
+- Item 3, re-election of Fitzpatrick: Chair since 1 Jul 2020; member of Audit, Risk and Compliance and of People and Community; Chair of Nominations; career and qualifications as in the AR. The Board considers Fitzpatrick independent. The other directors recommend re-election.
+- Item 4, election of Rousselot: appointed NED effective 6 Oct 2026; more than 25 years in the sector; senior leadership and CEO roles at Telstra, NBN Co and Chorus leading network, technology and operational transformation programs; directorships and industry-body roles including NED of the Telecommunications Forum of New Zealand. The Board considers Rousselot independent. The other directors recommend election.
+- The notice points to the CGS at https://www.aussiebroadband.com.au/investor-centre/ for the appointment, election and re-election process.

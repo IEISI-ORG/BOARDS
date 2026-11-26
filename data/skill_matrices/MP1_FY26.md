@@ -6,9 +6,9 @@
 
 | Capability (verbatim) | Definition (verbatim) | Highly | Moderately |
 |---|---|---|---|
-| NaaS/SaaS Business | "Experience working in a NaaS, SaaS, cloud or digital platform business" | 5 | 2 |
-| Global Markets | "Experience in Megaport's current and emerging global markets, particularly in the US" | 5 | 2 |
-| **Product Development** | "Experience in digital infrastructure products and solutions, emerging technology trends, and implications for innovation" | **3** | **4** |
+| NaaS/SaaS Business | Has worked in a network-as-a-service, software-as-a-service, cloud or digital platform business | 5 | 2 |
+| Global Markets | Knows Megaport's current and emerging global markets, especially the US | 5 | 2 |
+| **Product Development** | Knows digital infrastructure products and solutions, emerging technology trends and what they mean for innovation | **3** | **4** |
 | Business Development | data-driven customer insight, sales, marketing, BD | 5 | 2 |
 | Executive Leadership | | 6 | 1 |
 | Strategy | incl. M&A and partnerships | 6 | 1 |
@@ -20,6 +20,6 @@
 | Business & Political Networks | | 5 | 2 |
 | Legal | | 3 | 4 |
 
-- **Board claim (verbatim):** matrix "strongly aligns with the Company's core business ... with most directors having held senior roles in US-based technology companies."
+- **Board claim (paraphrased):** the matrix aligns closely with the core business, and most directors have held senior roles in US-based technology companies (CGS; the company's own matrix PDF says "US based companies").
 - **Report check (I7):** the report's "7/7 NaaS/SaaS; 3 highly + 4 moderately in product development" also holds for the FY26 matrix on the current board. I7 resolved — cite FY26.
 - **Comparison with scoring frame (all 7 scored):** L5 2 (Adelson, Lad), L4 2 (Reid, Klayko), L2 1, L1 2. 3 "highly developed" in Product Development vs 2 at L5 — closest match between self-assessment and scored evidence in the set so far.

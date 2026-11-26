@@ -4,7 +4,7 @@ Numbers only. Each figure lists its source, the exact URL queried and the UTC re
 
 ## Registry holder(s) and allocations (APNIC RDAP)
 
-- **iseek Communications Pty Ltd** (ORG-ICPL16-AP) — 3 ASNs; 0 IPv4 blocks; 0 IPv6 blocks. Source: https://rdap.apnic.net/entity/ORG-ICPL16-AP (retrieved 2026-10-01T01:36:46Z)
+- **iseek Communications Pty Ltd** (ORG-ICPL16-AP) — 3 ASNs; 0 IPv4 blocks; 0 IPv6 blocks. Source: https://rdap.apnic.net/entity/ORG-ICPL16-AP (retrieved 2026-11-26T09:05:16Z)
 
 ## Totals
 
@@ -15,7 +15,7 @@ Numbers only. Each figure lists its source, the exact URL queried and the UTC re
 | IPv6 blocks registered | 0 | APNIC RDAP |
 | IPv4 prefixes routed (originated by these ASNs) | 0 | RIPEstat announced-prefixes |
 | IPv6 prefixes routed | 0 | RIPEstat announced-prefixes |
-| ROAs (VRPs) inside registered IPv4 blocks | 0 | https://rpki.cloudflare.com/rpki.json (version 2026-10-01T01:02:14Z; retrieved 2026-10-01T01:27:49Z) |
+| ROAs (VRPs) inside registered IPv4 blocks | 0 | https://rpki.cloudflare.com/rpki.json (version 2026-11-26T08:23:45Z; retrieved 2026-11-26T08:52:48Z) |
 | ROAs (VRPs) inside registered IPv6 blocks | 0 | same |
 | RPKI status of announcements, valid / invalid / not-found (counted per origin-ASN + prefix pair) | 0 / 0 / 0 | route-origin validation (RFC 6811) of RIPEstat prefixes against the RPKI data set above |
 | ASNs with an ASPA object | 0 of 3 | https://rpki.cloudflare.com/rpki.json (`aspas`) |
@@ -31,8 +31,8 @@ Numbers only. Each figure lists its source, the exact URL queried and the UTC re
 
 ## Source queries
 
-- AS24473: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS24473 (2026-10-01T01:36:48Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU24473 (2026-10-01T01:36:51Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU24473 (2026-10-01T01:36:52Z)
-- AS38085: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS38085 (2026-10-01T01:36:54Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU38085 (2026-10-01T01:36:57Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU38085 (2026-10-01T01:36:58Z)
-- AS38309: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS38309 (2026-10-01T01:37:01Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU38309 (2026-10-01T01:37:04Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU38309 (2026-10-01T01:37:05Z)
+- AS24473: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS24473 (2026-11-26T09:05:19Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU24473 (2026-11-26T09:05:23Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU24473 (2026-11-26T09:05:25Z)
+- AS38085: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS38085 (2026-11-26T09:05:27Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU38085 (2026-11-26T09:05:31Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU38085 (2026-11-26T09:05:32Z)
+- AS38309: prefixes https://stat.ripe.net/data/announced-prefixes/data.json?resource=AS38309 (2026-11-26T09:05:34Z); ROV https://stats.labs.apnic.net/cgi-bin/rpki-json-table.pl?x=AU38309 (2026-11-26T09:05:38Z); IPv6 https://stats.labs.apnic.net/cgi-bin/json-table-v6.pl?x=AU38309 (2026-11-26T09:05:39Z)
 
 APNIC Labs data: "(c) APNIC Pty/Ltd. re-use with attribution permitted". RIPEstat data used under the RIPEstat Service Terms and Conditions.
